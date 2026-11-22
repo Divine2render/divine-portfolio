@@ -1,5 +1,15 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Booking form email
+
+The “Book me” form sends enquiries through the Resend API from the server. Copy `.env.example` to `.env.local`, then set:
+
+- `RESEND_API_KEY`: an API key from your Resend account.
+- `RESEND_FROM_EMAIL`: a sender address on a domain verified in Resend (for example, `Divine Portfolio <bookings@yourdomain.com>`).
+- `RESEND_TO_EMAIL`: the inbox that should receive project enquiries.
+
+Restart the development server after changing environment variables. Keep `.env.local` private and add the same variables to your production host’s environment settings before deployment. The API key is only read by the server route at `/api/bookings`.
+
 ## Getting Started
 
 First, run the development server:
