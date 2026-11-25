@@ -17,6 +17,7 @@ import Speed from "./components/Speed";
 import Process from "./components/Process";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
+import ScrollReveal from "./components/ScrollReveal";
 
 export default function Home() {
   return (
@@ -29,28 +30,29 @@ export default function Home() {
         lineHeight: "1.55",
       }}
     >
-      <section
-        id="top"
-        style={{ padding: "20px 20px 0", background: "#f4f1eb" }}
-      >
-        <Header />
-        <Hero />
-        <PhoneShowcase />
-        <Testimonials />
-        <DirectContact />
-        <GuidingPrinciples />
-      </section>
-      <Credentials />
-      <About />
-      <Why />
-      <Services />
-      <OperationsTeaser />
-      <Work />
-      <DesignerDeveloper />
-      <Stack />
-      <Speed />
-      <Process />
-      <Contact />
+      <ScrollReveal>
+        <section
+          id="top"
+          style={{ padding: "20px 20px 0", background: "#f4f1eb" }}
+        >
+          <Header />
+          <Hero />
+          <PhoneShowcase />
+          <Testimonials />
+          <DirectContact />
+          <GuidingPrinciples />
+        </section>
+        <Credentials />
+        <About />
+        <Why />
+        <Services />
+        <Work />
+        <DesignerDeveloper />
+        <Stack />
+        <Speed />
+        <Process />
+        <Contact />
+      </ScrollReveal>
       <Footer />
     </div>
   );

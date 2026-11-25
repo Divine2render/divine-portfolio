@@ -6,6 +6,7 @@ export default function Contact() {
     <section id="contact" style={{ padding: "56px 0 96px" }}>
       <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "0 24px" }}>
         <div
+          className="contact-panel"
           style={{
             background: "#1b211e",
             color: "#FFFFFF",

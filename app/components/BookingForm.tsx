@@ -53,15 +53,16 @@ export default function BookingForm() {
 
   const fieldStyle = {
     width: "100%",
+    minHeight: "48px",
     padding: "12px 14px",
     border: "1px solid #d1ccc1",
     borderRadius: "10px",
-    font: "400 15px Plus Jakarta Sans, sans-serif",
+    font: "400 16px Plus Jakarta Sans, sans-serif",
     color: "#1d2520",
   };
 
   return (
-    <div style={{ flex: "1 1 420px", minWidth: "0", background: "#FFFFFF", color: "#1d2520", borderRadius: "20px", padding: "32px" }}>
+    <div className="booking-form-card" style={{ flex: "1 1 420px", minWidth: "0", background: "#FFFFFF", color: "#1d2520", borderRadius: "20px", padding: "32px" }}>
       <h3 style={{ margin: "0", fontFamily: "'Plus Jakarta Sans', sans-serif", fontSize: "24px" }} id="booking-form" tabIndex={-1}>
         Book me
       </h3>
@@ -81,7 +82,7 @@ export default function BookingForm() {
         </div>
 
         <p id="type-label" style={{ margin: "24px 0 10px", fontSize: "14px", fontWeight: "600" }}>What are you building?</p>
-        <div role="group" aria-labelledby="type-label" style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
+        <div role="group" aria-labelledby="type-label" className="booking-options">
           {["E-commerce store", "AI web app / chatbot", "Landing page", "Booking system", "Membership portal", "Speed audit", "Something else"].map((option) => (
             <button key={option} type="button" id={option === "Something else" ? "other-type-button" : undefined} aria-pressed={type === option} aria-expanded={option === "Something else" ? isOther : undefined} aria-controls={option === "Something else" ? "other-project" : undefined} className="chip chip-type" onClick={() => handleType(option)}>{option}</button>
           ))}
@@ -92,7 +93,7 @@ export default function BookingForm() {
         </div>
 
         <p id="when-label" style={{ margin: "24px 0 10px", fontSize: "14px", fontWeight: "600" }}>When do you need it?</p>
-        <div role="group" aria-labelledby="when-label" style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
+        <div role="group" aria-labelledby="when-label" className="booking-options booking-options-timing">
           {["Within 24–48 hours", "Within 2 weeks", "Within a month", "Flexible"].map((option) => (
             <button key={option} type="button" className="chip chip-budget" aria-pressed={budget === option} onClick={() => setBudget(option)}>{option}</button>
           ))}

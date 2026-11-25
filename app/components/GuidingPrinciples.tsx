@@ -1,6 +1,7 @@
 export default function GuidingPrinciples() {
   return (
     <div
+      data-scroll-reveal="true"
       style={{
         position: "relative",
         zIndex: "2",
